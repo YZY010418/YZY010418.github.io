@@ -1,12 +1,14 @@
 ---
-title: "Assist Protein Folding by Glycosylation"
+title: "L-Glycosidase-Cleavable Natural Glycans Facilitate the Chemical Synthesis of Correctly Folded Disulfide-Bonded D-Proteins"
 collection: publications
 category: manuscripts
 permalink: /publication/glycosylation-assisted-protein-folding
 excerpt: "Glycosylation can suppress aggregation during folding, enabling chemical synthesis of proteins previously considered difficult to fold."
 date: 2024-02-17
-venue: "Angewandte Chemie"
-citation: "T. Wang, W. Shi, Z. Yang, et al. (2024). &quot;Assist Protein Folding by Glycosylation.&quot; <i>Angewandte Chemie</i>, 136, e202313640."
+venue: "Angew. Chem. Int. Ed."
+authors_short: "Weiwei Shi, Tongyue Wang, Ziyi Yang, et al."
+paperurl: "https://doi.org/10.1002/anie.202313640"
+citation: "Weiwei Shi, Tongyue Wang, Ziyi Yang, et al. (2024). &quot;L-Glycosidase-Cleavable Natural Glycans Facilitate the Chemical Synthesis of Correctly Folded Disulfide-Bonded D-Proteins.&quot; <i>Angew. Chem. Int. Ed.</i>, 63, e202313640."
 ---
 
 This work showed that glycosylation can help prevent aggregation during folding and expand the set of proteins accessible through chemical protein synthesis.

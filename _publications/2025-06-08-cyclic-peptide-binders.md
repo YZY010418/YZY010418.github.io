@@ -1,13 +1,16 @@
 ---
-title: "Design Cyclic Peptide Binders"
+title: "CPSea: Large-scale cyclic peptide-protein complex dataset for machine learning in cyclic peptide design"
 collection: publications
 category: conferences
 permalink: /publication/design-cyclic-peptide-binders
 excerpt: "Large-scale cyclic-peptide-receptor structure datasets built from intra-protein interfaces and cyclic-compatible conformations for model scaling."
 date: 2025-06-08
 venue: "NeurIPS"
-paperurl: "https://openreview.net/pdf?id=CfOsKx3jF8"
-citation: "Z. Yang, H. Xie, Y. Jia, et al. (2025). &quot;Design Cyclic Peptide Binders.&quot; <i>NeurIPS</i>."
+authors_short: "Ziyi Yang, Hanyuan Xie, Yinjun Jia, et al."
+paperurl: "https://proceedings.neurips.cc/paper_files/paper/2025/hash/3eec719ab86712d32b065c5977f94ad0-Abstract-Datasets_and_Benchmarks_Track.html"
+codeurl: "https://github.com/YZY010418/CPSea"
+dataurl: "https://zenodo.org/records/17324994"
+citation: "Ziyi Yang, Hanyuan Xie, Yinjun Jia, et al. (2025). &quot;CPSea: Large-scale cyclic peptide-protein complex dataset for machine learning in cyclic peptide design.&quot; <i>NeurIPS</i>."
 ---
 
 This project builds CPSea1, a large-scale cyclic-peptide-receptor dataset based on residue-distance screening of intra-protein interfaces, to support model scaling for cyclic peptide binder design.
