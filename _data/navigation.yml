@@ -9,10 +9,10 @@
 
 main:
   - title: "Research"
-    url: /research/
+    url: /#research
 
-  - title: "Publications"
-    url: /research/#publications
+  - title: "Selected Publications"
+    url: /#publications
 
   - title: "CV"
     url: /files/CV_Ziyi_Yang.pdf
