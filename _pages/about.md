@@ -10,25 +10,19 @@ redirect_from:
 😊 Hi, I am Ziyi Yang, a Ph.D. candidate in Organic Chemistry at Tsinghua University. My work lies at the intersection of computational protein design and chemical protein synthesis, with the goal of designing and synthesizing functional proteins, including therapeutics, catalysts, materials, and more, that ***go beyond what evolution on Earth has explored***.
 
 [Research]({{ "/research/" | relative_url }}){: #research .btn .btn--primary}
+[Selected Publications]({{ "/research/" | relative_url }}#publications){: #publications .btn}
 [Download CV](/files/CV_Ziyi_Yang.pdf){: .btn}
 [GitHub](https://github.com/YZY010418){: .btn}
 
-## Selected Publications {#publications}
-
-<ul class="publication-list">
-{% assign papers = site.publications | sort: "date" | reverse %}
-{% for paper in papers %}
-  <li>
-    <div class="publication-list__venue">{{ paper.venue | escape }} <span>{{ paper.date | date: "%Y" }}</span></div>
-    <div>
-      <a class="publication-list__title" href="{{ paper.paperurl | default: paper.url | escape }}">{{ paper.title | escape }}</a>
-      <div class="publication-list__authors">{{ paper.authors_short | escape | replace: "Ziyi Yang", "<strong>Ziyi Yang</strong>" }}</div>
-      {% if paper.codeurl %}<a class="publication-list__resource" href="{{ paper.codeurl }}">Code</a>{% endif %}
-      {% if paper.dataurl %}<a class="publication-list__resource" href="{{ paper.dataurl }}">Dataset</a>{% endif %}
-    </div>
-  </li>
-{% endfor %}
-</ul>
+<script>
+  function followAcademicSection() {
+    if (location.hash === "#research" || location.hash === "#publications") {
+      location.replace(document.getElementById(location.hash.slice(1)).href);
+    }
+  }
+  followAcademicSection();
+  window.addEventListener("hashchange", followAcademicSection);
+</script>
 
 ## Experience
 

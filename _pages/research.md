@@ -42,3 +42,20 @@ Here is a more detailed summary of my research.
 * **Protein Segment Ligation.**  I spent my first two years of PhD mainly on using split intein systems for the total synthesis of ultra-large proteins (>100 kDa). The manuscript is under preparation.
 
 * **Protein Folding.** I studied how glycosylation can suppress aggregation during folding and enable the synthesis of proteins that are otherwise difficult to fold. These work were done when I was an undergraduate. I participated in [a paper](https://onlinelibrary.wiley.com/doi/abs/10.1002/anie.202313640) about this strategy.
+
+## Selected Publications {#publications}
+
+<ul class="publication-list">
+{% assign papers = site.publications | sort: "date" | reverse %}
+{% for paper in papers %}
+  <li>
+    <div>
+      <a class="publication-list__title" href="{{ paper.paperurl | default: paper.url | escape }}">{{ paper.title | escape }}</a>
+      <span class="publication-list__venue">{{ paper.venue | escape }} {{ paper.date | date: "%Y" }}</span>
+    </div>
+    <div class="publication-list__authors">{{ paper.authors_short | escape | replace: "Ziyi Yang", "<strong>Ziyi Yang</strong>" }}</div>
+    {% if paper.codeurl %}<a class="publication-list__resource" href="{{ paper.codeurl }}">Code</a>{% endif %}
+    {% if paper.dataurl %}<a class="publication-list__resource" href="{{ paper.dataurl }}">Dataset</a>{% endif %}
+  </li>
+{% endfor %}
+</ul>
