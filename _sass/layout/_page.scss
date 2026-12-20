@@ -447,6 +447,15 @@
     }
   }
 
+  &__authors a {
+    color: inherit;
+    text-decoration: none;
+
+    &:hover, &:focus {
+      text-decoration: underline;
+    }
+  }
+
   &__authors,
   &__resource {
     margin-top: 0.25em;
