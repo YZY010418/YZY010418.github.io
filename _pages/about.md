@@ -57,13 +57,18 @@ Here is a more detailed summary of my research.
 {% assign papers = site.publications | sort: "date" | reverse %}
 {% for paper in papers %}
   <li>
+    {% if paper.field == "AI" %}
+      <i class="publication-list__icon fa-solid fa-microchip" role="img" aria-label="AI" title="AI"></i>
+    {% elsif paper.field == "Chemistry" %}
+      <i class="publication-list__icon fa-solid fa-flask" role="img" aria-label="Chemistry" title="Chemistry"></i>
+    {% endif %}
     <div>
       <a class="publication-list__title" href="{{ paper.paperurl | default: paper.url | escape }}">{{ paper.title | escape }}</a>
       <span class="publication-list__venue">{{ paper.venue | escape }} {{ paper.date | date: "%Y" }}</span>
     </div>
     <div class="publication-list__authors">
       {{ paper.authors_short
-        | markdownify | remove: "<p>" | remove: "</p>"
+        | escape
         | replace: "Ziyi Yang", "<strong>Ziyi Yang</strong>"
         | replace: "†", '<sup title="Co-first author">†</sup>'
         | replace: "*", '<sup title="Corresponding author">*</sup>' }}

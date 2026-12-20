@@ -1,6 +1,7 @@
 ---
 title: "CPSea: Large-scale cyclic peptide-protein complex dataset for machine learning in cyclic peptide design"
 collection: publications
+field: AI
 category: conferences
 permalink: /publication/design-cyclic-peptide-binders
 excerpt: "Large-scale cyclic-peptide-receptor structure datasets built from intra-protein interfaces and cyclic-compatible conformations for model scaling."

@@ -1,6 +1,7 @@
 ---
 title: "L-Glycosidase-Cleavable Natural Glycans Facilitate the Chemical Synthesis of Correctly Folded Disulfide-Bonded D-Proteins"
 collection: publications
+field: Chemistry
 category: manuscripts
 permalink: /publication/glycosylation-assisted-protein-folding
 excerpt: "Glycosylation can suppress aggregation during folding, enabling chemical synthesis of proteins previously considered difficult to fold."

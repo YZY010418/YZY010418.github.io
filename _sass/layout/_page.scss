@@ -411,9 +411,32 @@
   list-style: none;
 
   > li {
+    position: relative;
     margin: 0;
-    padding: 1em 0;
+    padding: 1em 0 1em 1.65em;
     border-bottom: 1px solid var(--global-border-color);
+  }
+
+  &__icon.fa-solid {
+    position: absolute;
+    top: 1em;
+    left: 0;
+    width: 1.15em;
+    line-height: inherit;
+    text-align: center;
+    color: #286780;
+
+    &.fa-flask {
+      color: #297358;
+    }
+
+    html[data-theme="dark"] & {
+      color: #95d5ee;
+
+      &.fa-flask {
+        color: #96dfba;
+      }
+    }
   }
 
   &__venue {
@@ -440,15 +463,6 @@
   a.publication-list__title {
     color: var(--global-text-color);
     font-weight: 700;
-    text-decoration: none;
-
-    &:hover, &:focus {
-      text-decoration: underline;
-    }
-  }
-
-  &__authors a {
-    color: inherit;
     text-decoration: none;
 
     &:hover, &:focus {

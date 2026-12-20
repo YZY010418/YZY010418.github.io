@@ -1,6 +1,7 @@
 ---
 title: "Advances in the chemical synthesis of human proteoforms"
 collection: publications
+field: Chemistry
 category: manuscripts
 permalink: /publication/human-proteoforms
 date: 2025-04-08

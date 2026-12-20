@@ -1,6 +1,7 @@
 ---
 title: "Cross-Chirality Generalization by Axial Vectors for Hetero-Chiral Protein-Peptide Interaction Design"
 collection: publications
+field: AI
 category: conferences
 permalink: /publication/cross-chirality-generalization
 excerpt: "Axial-vector and pseudo-scalar features encode molecular chirality for hetero-chiral protein-peptide interaction design."

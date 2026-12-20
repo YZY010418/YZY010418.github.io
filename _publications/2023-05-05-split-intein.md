@@ -1,6 +1,7 @@
 ---
 title: "Split Intein: a Versatile Tool for Traceless Peptide Segment Ligation"
 collection: publications
+field: Chemistry
 category: manuscripts
 permalink: /publication/split-intein
 date: 2023-05-05
