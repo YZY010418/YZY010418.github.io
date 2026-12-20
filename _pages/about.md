@@ -49,9 +49,9 @@ Here is a more detailed summary of my research.
 
 * **Protein Folding.** I studied how glycosylation can suppress aggregation during folding and enable the synthesis of proteins that are otherwise difficult to fold. These work were done when I was an undergraduate. I participated in [a paper](https://onlinelibrary.wiley.com/doi/abs/10.1002/anie.202313640) about this strategy.
 
-## Selected Publications {#publications}
+## Publications {#publications}
 
-<p class="small"><sup>†</sup> Co-first authors (equal contribution).</p>
+<p class="small"><sup>†</sup> Co-first authors (equal contribution). &nbsp; <sup>*</sup> Corresponding author.</p>
 
 <ul class="publication-list">
 {% assign papers = site.publications | sort: "date" | reverse %}
@@ -61,7 +61,13 @@ Here is a more detailed summary of my research.
       <a class="publication-list__title" href="{{ paper.paperurl | default: paper.url | escape }}">{{ paper.title | escape }}</a>
       <span class="publication-list__venue">{{ paper.venue | escape }} {{ paper.date | date: "%Y" }}</span>
     </div>
-    <div class="publication-list__authors">{{ paper.authors_short | markdownify | remove: "<p>" | remove: "</p>" | replace: "Ziyi Yang", "<strong>Ziyi Yang</strong>" | replace: "†", '<sup title="Co-first author">†</sup>' }}</div>
+    <div class="publication-list__authors">
+      {{ paper.authors_short
+        | markdownify | remove: "<p>" | remove: "</p>"
+        | replace: "Ziyi Yang", "<strong>Ziyi Yang</strong>"
+        | replace: "†", '<sup title="Co-first author">†</sup>'
+        | replace: "*", '<sup title="Corresponding author">*</sup>' }}
+    </div>
     {% if paper.codeurl %}<a class="publication-list__resource" href="{{ paper.codeurl }}">Code</a>{% endif %}
     {% if paper.dataurl %}<a class="publication-list__resource" href="{{ paper.dataurl }}">Dataset</a>{% endif %}
   </li>
