@@ -405,6 +405,47 @@
   scroll-margin-top: $masthead-height;
 }
 
+.publication-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+
+  label {
+    margin: 0;
+    padding: 0.5em 0 0.5em 0.4em;
+    font-size: 0.9em;
+  }
+
+  input[type="checkbox"] {
+    width: 1em;
+    height: 1em;
+    accent-color: #286780;
+  }
+
+  .publication-summary {
+    order: -1;
+    padding-right: 0.5em;
+    font-size: 0.9em;
+    font-weight: 600;
+  }
+
+  .publication-key,
+  .publication-list {
+    grid-column: 1 / -1;
+  }
+
+  .publication-key {
+    margin: 0.25em 0 0.6em;
+    font-size: $type-size-6;
+  }
+
+  input:not(:checked) ~ .publication-list .publication-list__additional,
+  input:not(:checked) ~ .publication-summary .publication-summary__all,
+  input:checked ~ .publication-summary .publication-summary__first {
+    display: none;
+  }
+}
+
 .publication-list {
   margin: 0;
   padding: 0;

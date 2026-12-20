@@ -51,12 +51,19 @@ Here is a more detailed summary of my research.
 
 ## Publications {#publications}
 
-<p class="small"><sup>†</sup> Co-first authors (equal contribution). &nbsp; <sup>*</sup> Corresponding author.</p>
-
-<ul class="publication-list">
 {% assign papers = site.publications | sort: "date" | reverse %}
+{% assign lead_papers = papers | where: "first_or_cofirst", true %}
+<div class="publication-section">
+  <input type="checkbox" id="show-all-publications" aria-controls="publication-list" autocomplete="off">
+  <label for="show-all-publications">Show all</label>
+  <div class="publication-summary" aria-live="polite">
+    <span class="publication-summary__first">First or co-first author ({{ lead_papers.size }})</span>
+    <span class="publication-summary__all">All publications ({{ papers.size }})</span>
+  </div>
+  <div class="publication-key"><sup>†</sup> Co-first authors (equal contribution). &nbsp; <sup>*</sup> Corresponding author.</div>
+  <ul id="publication-list" class="publication-list">
 {% for paper in papers %}
-  <li>
+  <li{% unless paper.first_or_cofirst %} class="publication-list__additional"{% endunless %}>
     {% if paper.field == "AI" %}
       <i class="publication-list__icon fa-solid fa-microchip" role="img" aria-label="AI" title="AI"></i>
     {% elsif paper.field == "Chemistry" %}
@@ -77,7 +84,8 @@ Here is a more detailed summary of my research.
     {% if paper.dataurl %}<a class="publication-list__resource" href="{{ paper.dataurl }}">Dataset</a>{% endif %}
   </li>
 {% endfor %}
-</ul>
+  </ul>
+</div>
 
 ## Experience
 

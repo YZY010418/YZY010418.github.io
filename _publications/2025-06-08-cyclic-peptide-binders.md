@@ -7,6 +7,7 @@ permalink: /publication/design-cyclic-peptide-binders
 excerpt: "Large-scale cyclic-peptide-receptor structure datasets built from intra-protein interfaces and cyclic-compatible conformations for model scaling."
 date: 2025-06-08
 venue: "NeurIPS"
+first_or_cofirst: true
 authors_short: "Ziyi Yang, Hanyuan Xie, Yinjun Jia, et al."
 paperurl: "https://proceedings.neurips.cc/paper_files/paper/2025/hash/3eec719ab86712d32b065c5977f94ad0-Abstract-Datasets_and_Benchmarks_Track.html"
 codeurl: "https://github.com/YZY010418/CPSea"

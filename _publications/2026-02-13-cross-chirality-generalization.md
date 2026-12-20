@@ -7,6 +7,7 @@ permalink: /publication/cross-chirality-generalization
 excerpt: "Axial-vector and pseudo-scalar features encode molecular chirality for hetero-chiral protein-peptide interaction design."
 date: 2026-02-13
 venue: "ICML"
+first_or_cofirst: true
 authors_short: "Ziyi Yang†, Zitong Tian†, Yinjun Jia†, et al."
 paperurl: "https://proceedings.mlr.press/v306/yang26by.html"
 codeurl: "https://github.com/YZY010418/PepMirror"
