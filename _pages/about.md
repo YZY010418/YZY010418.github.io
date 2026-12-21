@@ -13,7 +13,7 @@ redirect_from:
 
 I have a background in chemical biology and chemical protein synthesis. Since 2023, I have worked in the [Lei Liu group](http://www.liulab-tsinghua.com) at the Department of Chemistry, Tsinghua University, where I have focused on developing new chemical reactions and strategies to enable the total synthesis of larger and more diverse proteins.
 
-As our synthetic capabilities continue to grow rapidly, one fundamental question remains: *Where is the place where chemical protein synthesis exhibits its power?* Given that biological technologies such as recombinant expression can already produce most existing proteins, chemical synthesis is most compelling when it enables access to **noncanonical proteins** that cannot be produced by biological systems. These include proteins with precise post-translational modifications, artificial functional groups, or noncanonical amino acids, namely, proteins that go beyond the 20 amino acids selected by evolution.
+As our synthetic capabilities continue to grow rapidly, one fundamental question remains: *Why do we need chemical protein synthesis?* Given that biological technologies such as recombinant expression can already produce most existing proteins, chemical synthesis is most compelling when it enables access to **noncanonical proteins** that cannot be produced by biological systems. These include proteins with precise post-translational modifications, artificial functional groups, or mirror-image amino acids, namely, proteins that go beyond the 20 amino acids selected by evolution.
 
 For natural proteins, evolution has already provided clues about which sequences are foldable and functional, making the synthetic targets relatively clear. For noncanonical proteins, however, we do not yet have such guidance. We may say that chemical synthesis gives us the possibility to “*create a new nature beside the old*” — to borrow R. B. Woodward’s phrase — but we can only do so if we have a blueprint that tells us what to synthesize.
 
@@ -21,7 +21,7 @@ The emergence of AI offers an opportunity to transfer knowledge from natural pro
 
 My previous research has focused on synthetic data and representation learning at peptide-level where the folding problem is relatively simple. I am currently working on designing larger proteins or protein systems including ncAAs, glycans, nucleic acids, small molecules and so on. I think my research interest is related to some long-term scientific questions, such as:
 
-* (1) Can we solve the general folding problem: predicting the folded structures of macromolecules beyond proteins?
+* (1) Can we solve the general folding problem—predicting the folded conformations of any foldable macromolecular system?
 * (2) Are there more folding motifs in the universe if we introduce ncAAs in the protein alphabet?
 * (3) Do valuable functional molecules actually exist beyond the chemical space adopted by Earth lives?
 
