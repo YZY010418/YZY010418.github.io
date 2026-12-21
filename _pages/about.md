@@ -4,8 +4,8 @@ title: "Research"
 title_id: research
 author_profile: true
 friend:
-  name: ""
-  url: ""
+  name: "Tianyi Zhang (张天翊)"
+  url: "https://a4444z.github.io/"
 redirect_from:
   - /about/
   - /about.html
