@@ -2,12 +2,13 @@
 permalink: /more-about-me/
 title: "More About Me"
 author_profile: true
+show_friends: true
 ---
 
 ## <img src="/images/interests/thinking.svg" alt=""> Philosophy of Science {#philosophy-of-science}
 {: .interest-heading}
 
-I’m fascinated by the philosophy and history of science. I think it’s natural for scientists to wonder how we came to know what we know. [Prof. Wu Guosheng](https://baike.baidu.com/en/item/Wu%20Guosheng/1426608) and [Prof. Wang Wei](https://baike.baidu.com/en/item/Wang%20Wei/3482931?from=baikecn) have both been a great inspiration to me.
+I’m fascinated by the philosophy and history of science. I think it’s natural for scientists to ask whether the science we do is itself “scientific.” [Prof. Wu Guosheng](https://baike.baidu.com/en/item/Wu%20Guosheng/1426608) and [Prof. Wang Wei](https://baike.baidu.com/en/item/Wang%20Wei/3482931?from=baikecn) have both been a great inspiration to me.
 
 ## <img id="about-consciousness-and-death" src="/images/interests/brain.svg" alt=""> About Consciousness {#about-consciousness}
 {: .interest-heading}
@@ -19,14 +20,14 @@ I’m particularly intrigued by Roger Penrose and Stuart Hameroff’s Orch&nbsp;
 ## <img id="the-origin-of-life-and-complexity-science" src="/images/interests/sprout.svg" alt=""> The Origin of Life {#the-origin-of-life}
 {: .interest-heading}
 
-*Could we synthesize an entire living system from scratch?* I started wondering about this in 2023 while working on chemical protein synthesis. Even after reading more about it, I struggled to turn that question into a concrete research project.
+*Could we synthesize an entire living system from scratch?* I started wondering about this in 2023 while working on chemical protein synthesis. Yet even after reading more about it, I struggled to turn that question into a concrete research project.
 
 I think there are really two questions behind the phrase “the origin of life.”
 
 1. *How did life begin on Earth?* This is a historical question. To answer it, we have to piece together clues from fossils and the geological record.
 2. *How can life emerge from nonliving matter?* This is a question for chemistry and complexity science.
 
-The second question caught my imagination when I first started reading about complexity science. I wanted to see whether I could build a physical system that exhibited the patterns those theories predicted. I found it hard to do that with proteins and peptides alone.
+The second question caught my imagination when I first started reading about complexity science. I wanted to see whether I could build a physical system that exhibited the patterns those theories predicted, but I found it hard to do that with proteins and peptides alone.
 
 ## <img src="/images/interests/holmes.svg" alt=""> Mysteries {#mysteries}
 {: .interest-heading}

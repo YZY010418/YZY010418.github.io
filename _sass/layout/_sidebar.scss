@@ -61,10 +61,10 @@
 }
 
 .sidebar__friends {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.3em 1em;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: baseline;
+  column-gap: 1em;
   margin-top: 1em;
   padding-top: 0.65em;
   border-top: 1px solid var(--global-border-color);
@@ -75,7 +75,10 @@
   }
 
   a {
-    display: inline-flex;
+    grid-column: 2;
+    display: flex;
+    width: fit-content;
+    max-width: 100%;
     align-items: center;
     gap: 0.5em;
     padding: 0.35em 0;
@@ -114,22 +117,31 @@
   }
 }
 
-@media screen and (min-width: $sidebar-screen-min-width) and (max-height: 820px) {
+@media screen and (min-width: $sidebar-screen-min-width) and (max-height: 860px) {
   .sidebar--with-friend {
     top: 0;
     height: calc(100vh - 7em);
 
     .author__avatar img {
-      max-width: 115px;
+      max-width: 100px;
     }
 
     .author__bio {
       margin-bottom: 0.65em;
+      line-height: 1.32;
+    }
+
+    .author__urls li {
+      margin-bottom: 0.15em;
     }
 
     .sidebar__friends {
       margin-top: 0.5em;
       padding-top: 0.4em;
+
+      a {
+        padding-block: 0.25em;
+      }
     }
   }
 }

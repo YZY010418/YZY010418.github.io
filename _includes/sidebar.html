@@ -1,20 +1,21 @@
 {% include base_path %}
 
 {% if page.author_profile or layout.author_profile or page.sidebar %}
-  {% assign friend_name = page.friend.name | strip %}
-  {% assign friend_url = page.friend.url | strip %}
-  {% assign show_friend = false %}
-  {% if friend_name != "" and friend_url != "" %}{% assign show_friend = true %}{% endif %}
-  <div class="sidebar sticky{% if show_friend %} sidebar--with-friend{% endif %}">
+  {% if page.show_friends and site.data.friends.size > 0 %}
+    {% assign friends = site.data.friends %}
+  {% endif %}
+  <div class="sidebar sticky{% if friends %} sidebar--with-friend{% endif %}">
   {% if page.author_profile or layout.author_profile %}{% include author-profile.html %}{% endif %}
-  {% if show_friend %}
+  {% if friends %}
     <section class="sidebar__friends" aria-labelledby="friends-heading">
       <h3 id="friends-heading">Friends</h3>
-      <a href="{{ friend_url | escape }}" target="_blank" rel="noopener noreferrer">
-        <i class="fa-solid fa-link fa-fw" aria-hidden="true"></i>
-        <span>{{ friend_name | escape }}</span>
-        <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-      </a>
+      {% for friend in friends %}
+        <a href="{{ friend.url | escape }}" target="_blank" rel="noopener noreferrer">
+          <i class="fa-solid fa-link fa-fw" aria-hidden="true"></i>
+          <span>{{ friend.name | escape }}</span>
+          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+        </a>
+      {% endfor %}
     </section>
   {% endif %}
   {% if page.sidebar %}

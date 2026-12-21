@@ -3,9 +3,7 @@ permalink: /
 title: "Research"
 title_id: research
 author_profile: true
-friend:
-  name: "Tianyi Zhang (张天翊)"
-  url: "https://a4444z.github.io/"
+show_friends: true
 redirect_from:
   - /about/
   - /about.html
