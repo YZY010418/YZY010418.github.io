@@ -29,29 +29,6 @@ My previous research has focused on synthetic data and representation learning a
 
 With the power of AI and chemical protein synthesis, I believe we can begin to answer these questions.
 
-Here is a more detailed summary of my research.
-
-## Computational protein design
-
-* **Peptide Binder Design.**
-
-  * **Cyclic Peptide Design.** I built two large-scale peptide–receptor complex structure datasets, CPSea and CPSea2, based on the idea of (i) mimicking inter-chain interactions with intra-protein interfaces and (ii) decompose cyclic peptides into a linear peptide and a capping structure. These synthetic data supports model scaling for cyclic peptide binder design.
-    CPSea1 has been accepted to NeurIPS 2025, and CPSea2 has been accepted to NeurIPS 2026. [CPSea repo](https://github.com/YZY010418/CPSea), [CPSea2 repo](https://github.com/YZY010418/CPSea2)
-
-  * **Mirror-image Peptide Binders.** I developed a method to encode chirality into axial vectors or pseudoscalars to achieve chirality control and cross-chirality generalization. This enables the design of mirror-image peptide binders that show better stability and lower immunogenicity. This work has been accepted to ICML 2026. [PepMirror repo](https://github.com/YZY010418/PepMirror)
-
-  * **NCAA Peptide Binders.** I am working on a method to design peptide binders with unlimited by controllable types of ncAA.
-
-* **Protein Design.**
-
-  I am currently mainly working on applying new algorithms on protein design where ncAAs play important roles in there folding. I hope more results can be released soon!
-
-## Chemical protein synthesis
-
-* **Protein Segment Ligation.**  I spent my first two years of PhD mainly on using split intein systems for the total synthesis of ultra-large proteins (>100 kDa). The manuscript is under preparation.
-
-* **Protein Folding.** I studied how glycosylation can suppress aggregation during folding and enable the synthesis of proteins that are otherwise difficult to fold. These work were done when I was an undergraduate. I participated in [a paper](https://onlinelibrary.wiley.com/doi/abs/10.1002/anie.202313640) about this strategy.
-
 ## Publications {#publications}
 
 {% assign papers = site.publications | sort: "date" | reverse %}
@@ -99,16 +76,11 @@ Here is a more detailed summary of my research.
 
 ## Experience
 
-* **LigIT.AI**, Intern, 2026.07–present.
-* **Yanyan Lan Lab, Institute for AI Industry Research (AIR), Tsinghua University**, Intern, protein design with synthetic data and generative models, 2025.03–present.
-* **ByteDance AI Drug Discovery**, Intern, peptide drug design, 2026.04–2026.06.
-* **Jishen Zheng Lab, University of Science and Technology of China**, Summer visitor, directed evolution of split inteins via phage display, 2023.06–2023.07.
-* **Peilong Lu Lab, Westlake University**, Summer visitor, mirror-image peptide binder design via the RIF pipeline, 2022.07–2023.08.
+{% include timeline.html entries=site.data.timeline.experience %}
 
 ## Education
 
-* **Ph.D. in Organic Chemistry**, Tsinghua University, 2023–present. Expected graduation: June 2028.
-* **B.S. in Chemical Biology**, Tsinghua University, 2019–2023.
+{% include timeline.html entries=site.data.timeline.education %}
 
 ## Contact
 

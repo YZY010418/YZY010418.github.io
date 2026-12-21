@@ -1,0 +1,13 @@
+<ol class="timeline" role="list">
+  {% for entry in include.entries %}
+  <li{% unless entry.end %} class="timeline__current"{% endunless %}>
+    <div class="timeline__period">{{ entry.start | escape }} – {{ entry.end | default: "Present" | escape }}</div>
+    <div>
+      <strong>{{ entry.title | escape }}</strong>
+      {% if entry.role %}<span class="timeline__role">{{ entry.role | escape }}</span>{% endif %}
+      {% if entry.institution %}<div class="timeline__institution">{{ entry.institution | escape }}</div>{% endif %}
+      {% if entry.detail %}<div class="timeline__detail">{{ entry.detail | escape }}</div>{% endif %}
+    </div>
+  </li>
+  {% endfor %}
+</ol>

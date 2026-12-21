@@ -1,0 +1,41 @@
+experience:
+  - start: Jul 2026
+    title: LigIT.AI
+    role: Intern
+
+  - start: Mar 2025
+    title: Yanyan Lan Lab
+    role: Intern
+    institution: Institute for AI Industry Research (AIR), Tsinghua University
+    detail: Protein design with synthetic data and generative models
+
+  - start: Apr 2026
+    end: Jun 2026
+    title: ByteDance AI Drug Discovery
+    role: Intern
+    detail: Peptide drug design
+
+  - start: Jun 2023
+    end: Jul 2023
+    title: Jishen Zheng Lab
+    role: Summer visitor
+    institution: University of Science and Technology of China
+    detail: Directed evolution of split inteins via phage display
+
+  - start: Jul 2022
+    end: Aug 2023
+    title: Peilong Lu Lab
+    role: Summer visitor
+    institution: Westlake University
+    detail: Mirror-image peptide binder design via the RIF pipeline
+
+education:
+  - start: "2023"
+    title: Ph.D. in Organic Chemistry
+    institution: Tsinghua University
+    detail: Expected graduation in June 2028
+
+  - start: "2019"
+    end: "2023"
+    title: B.S. in Chemical Biology
+    institution: Tsinghua University

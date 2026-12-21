@@ -401,6 +401,8 @@
 }
 
 #publications,
+#experience,
+#education,
 #research {
   scroll-margin-top: $masthead-height;
 }
@@ -566,5 +568,112 @@
     display: inline-block;
     margin-right: 0.8em;
     color: var(--global-text-color);
+  }
+}
+
+.timeline {
+  --axis: 0.5em;
+  --accent: #286780;
+  --line: #c4dce1;
+  --muted: #586970;
+  margin: 1.2em 0 0;
+  padding: 0;
+  list-style: none;
+
+  html[data-theme="dark"] & {
+    --accent: #95d5ee;
+    --line: #54747c;
+    --muted: #c3d0d4;
+  }
+
+  > li {
+    position: relative;
+    margin: 0;
+    padding-left: 1.8em;
+
+    &:not(:last-child) {
+      padding-bottom: 1.45em;
+
+      &::before {
+        content: "";
+        position: absolute;
+        left: var(--axis);
+        top: 0.7em;
+        height: 100%;
+        width: 2px;
+        transform: translateX(-50%);
+        background: var(--line);
+      }
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      left: var(--axis);
+      top: 0.7em;
+      transform: translate(-50%, -50%);
+      width: 0.62em;
+      height: 0.62em;
+      border: 2px solid var(--accent);
+      border-radius: 50%;
+      background: var(--global-bg-color);
+    }
+  }
+
+  > .timeline__current::after {
+    background: var(--accent);
+    box-shadow: 0 0 0 0.2em var(--line);
+  }
+
+  &__period {
+    font-size: 0.82em;
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+    color: var(--muted);
+  }
+
+  &__current &__period,
+  &__role {
+    color: var(--accent);
+  }
+
+  &__role {
+    display: block;
+    white-space: nowrap;
+    font-size: 0.85em;
+    font-weight: 600;
+
+    @media (min-width: 360px) {
+      display: inline;
+
+      &::before { content: "· "; }
+    }
+  }
+
+  &__institution,
+  &__detail {
+    margin-top: 0.18em;
+    font-size: 0.9em;
+    text-wrap: pretty;
+  }
+
+  &__detail {
+    color: var(--muted);
+  }
+
+  @media (min-width: $small) {
+    --axis: 9.7em;
+
+    > li {
+      display: grid;
+      grid-template-columns: 8.4em 1fr;
+      column-gap: 2.6em;
+      align-items: baseline;
+      padding-left: 0;
+    }
+
+    &__period {
+      text-align: right;
+    }
   }
 }
