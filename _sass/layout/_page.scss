@@ -677,3 +677,17 @@
     }
   }
 }
+
+.interest-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+  scroll-margin-top: $masthead-height;
+
+  img {
+    width: 1.55em;
+    height: 1.55em;
+    flex: none;
+    scroll-margin-top: $masthead-height;
+  }
+}

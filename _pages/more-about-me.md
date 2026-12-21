@@ -4,32 +4,38 @@ title: "More About Me"
 author_profile: true
 ---
 
-## Philosophy of Science
+## <img src="/images/interests/thinking.svg" alt=""> Philosophy of Science {#philosophy-of-science}
+{: .interest-heading}
 
-I am also interested in philosophy of science and the history of science. I think these are subjects that naturally spark a scientist’s curiosity. [Prof. Wu Guosheng](https://baike.baidu.com/en/item/Wu%20Guosheng/1426608) and [Prof. Wang Wei](https://baike.baidu.com/en/item/Wang%20Wei/3482931?from=baikecn) really inspired me.
+I’m fascinated by the philosophy and history of science. I think it’s natural for scientists to wonder how we came to know what we know. [Prof. Wu Guosheng](https://baike.baidu.com/en/item/Wu%20Guosheng/1426608) and [Prof. Wang Wei](https://baike.baidu.com/en/item/Wang%20Wei/3482931?from=baikecn) have both been a great inspiration to me.
 
-## About Consciousness and Death
+## <img id="about-consciousness-and-death" src="/images/interests/brain.svg" alt=""> About Consciousness {#about-consciousness}
+{: .interest-heading}
 
-I sometimes reflect on death and self-awareness. I see the reluctance to discuss death as a form of avoidance, and I believe that those with a spirit of science should strive to understand it, and perhaps change it. I find Roger Penrose and Stuart Hameroff’s Orch OR theory an interesting proposal.
+I sometimes think about self-awareness and death. I suspect we shy away from talking about death partly because we’d rather not face our own mortality. To me, a scientific outlook means trying to understand death and asking whether we might one day be able to change it.
 
-## The Origin of Life and Complexity Science
+I’m particularly intrigued by Roger Penrose and Stuart Hameroff’s Orch&nbsp;OR theory of consciousness.
 
-Anyone working on chemical protein synthesis might naturally wonder: *Could we achieve the total synthesis of a living system?* I became interested in this question in 2023, but after reading more about it, I struggled to find a concrete research direction.
+## <img id="the-origin-of-life-and-complexity-science" src="/images/interests/sprout.svg" alt=""> The Origin of Life {#the-origin-of-life}
+{: .interest-heading}
 
-I think the origin-of-life problem actually encompasses two questions:
+*Could we synthesize an entire living system from scratch?* I started wondering about this in 2023 while working on chemical protein synthesis. Even after reading more about it, I struggled to turn that question into a concrete research project.
 
-* (i) How did life on Earth originate? A historical question.
-* (ii) How can life emerge from non-living matter? A question of chemistry or complexity science.
+I think there are really two questions behind the phrase “the origin of life.”
 
-The former one can only be properly answered by fossils and geological evidences. The latter one is rather interesting, especially when you learn those concepts in complexity science for the first time. I think it is attractive to find physical systems that realize the patterns described by theories. Sadly, I found it really hard to construct such systems with only proteins and peptides.
+1. *How did life begin on Earth?* This is a historical question. To answer it, we have to piece together clues from fossils and the geological record.
+2. *How can life emerge from nonliving matter?* This is a question for chemistry and complexity science.
 
-## Mysteries
+The second question caught my imagination when I first started reading about complexity science. I wanted to see whether I could build a physical system that exhibited the patterns those theories predicted. I found it hard to do that with proteins and peptides alone.
 
-I am a big fan of mysteries. **I’ve always felt that an important benchmark for AGI is its ability to write a mystery novel that truly draws me in.**
+## <img src="/images/interests/holmes.svg" alt=""> Mysteries {#mysteries}
+{: .interest-heading}
+
+I love a good mystery. **One of my personal tests for artificial general intelligence (AGI) is whether it can write a mystery novel that I can’t put down.**
 
 ### Novels
 
-My love of mystery fiction began with Keigo Higashino’s *Malice*, which started a period when I couldn’t get enough of this genre. Among the books that left a lasting impression on me are:
+Keigo Higashino’s *Malice* got me hooked on mystery novels. For a while, I couldn’t get enough of them. These are the ones that have stayed with me.
 
 | Title | Author |
 |:-:|:-:|
@@ -42,16 +48,16 @@ My love of mystery fiction began with Keigo Higashino’s *Malice*, which starte
 | *Dogra Magra* | Kyusaku Yumeno |
 | *The Name of the Rose* | Umberto Eco |
 
-I'm always dreaming of writing my own mystery novels 🤣.
+I still dream of writing a mystery novel of my own. 🤣
 
 ### Games
 
-*Danganronpa* and *Umineko When They Cry* are two video games that have left the strongest impression on me. I’m also interested in murder mystery role-playing games and alternate reality games (ARGs).
+Of all the games I’ve played, *Danganronpa* and *Umineko When They Cry* have left the strongest impression on me. I’m also interested in murder mystery role-playing games and alternate reality games (ARGs).
 
 ### Anime
 
-I’ve watched almost every episode of *Detective Conan* when I was a child.
+As a kid, I watched almost every episode of *Detective Conan*.
 
 ### TV Series
 
-I’m a big fan of *Detective Dee* and the classic *Sherlock Holmes* TV series starring Jeremy Brett.
+I’m a big fan of *Detective Dee* and the classic *Sherlock Holmes* series starring Jeremy Brett.
