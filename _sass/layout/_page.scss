@@ -511,6 +511,10 @@
     }
   }
 
+  &__authors span {
+    white-space: nowrap;
+  }
+
   &__authors,
   &__resource {
     margin-top: 0.25em;

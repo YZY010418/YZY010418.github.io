@@ -77,11 +77,14 @@ Here is a more detailed summary of my research.
       <span class="publication-list__venue">{{ paper.venue | escape }} {{ paper.date | date: "%Y" }}</span>
     </div>
     <div class="publication-list__authors">
-      {{ paper.authors_short
-        | escape
-        | replace: "Ziyi Yang", "<strong>Ziyi Yang</strong>"
-        | replace: "†", '<sup title="Co-first author">†</sup>'
-        | replace: "*", '<sup title="Corresponding author">*</sup>' }}
+      {% assign authors = paper.authors | split: ", " %}
+      {% for author in authors %}
+        <span>{{ author
+          | escape
+          | replace: "Ziyi Yang", "<strong>Ziyi Yang</strong>"
+          | replace: "†", '<sup title="Co-first author">†</sup>'
+          | replace: "*", '<sup title="Corresponding author">*</sup>' }}</span>{% unless forloop.last %},{% endunless %}
+      {% endfor %}
     </div>
     {% if paper.codeurl %}<a class="publication-list__resource" href="{{ paper.codeurl }}">Code</a>{% endif %}
     {% if paper.dataurl %}<a class="publication-list__resource" href="{{ paper.dataurl }}">Dataset</a>{% endif %}
