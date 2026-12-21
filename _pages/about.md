@@ -57,11 +57,15 @@ Here is a more detailed summary of my research.
 {% assign papers = site.publications | sort: "date" | reverse %}
 {% assign lead_papers = papers | where: "first_or_cofirst", true %}
 <div class="publication-section">
-  <input type="checkbox" id="show-all-publications" aria-controls="publication-list" autocomplete="off">
-  <label for="show-all-publications">Show all</label>
-  <div class="publication-summary" aria-live="polite">
-    <span class="publication-summary__first">First or co-first author ({{ lead_papers.size }})</span>
-    <span class="publication-summary__all">All publications ({{ papers.size }})</span>
+  <div class="publication-filter" role="radiogroup" aria-label="Filter publications by authorship">
+    <label>
+      <input type="radio" name="publication-filter" value="lead" aria-controls="publication-list" autocomplete="off" checked>
+      First / Co-first ({{ lead_papers.size }})
+    </label>
+    <label>
+      <input type="radio" name="publication-filter" value="all" aria-controls="publication-list" autocomplete="off">
+      All ({{ papers.size }})
+    </label>
   </div>
   <div class="publication-key"><sup>†</sup> Co-first authors (equal contribution). &nbsp; <sup>*</sup> Corresponding author.</div>
   <ul id="publication-list" class="publication-list">

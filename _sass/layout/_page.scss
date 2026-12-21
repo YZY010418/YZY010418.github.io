@@ -405,45 +405,86 @@
   scroll-margin-top: $masthead-height;
 }
 
-.publication-section {
+.publication-filter {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto auto;
-  align-items: center;
+  grid-template-columns: 2fr 1fr;
+  position: relative;
+  width: 19em;
+  max-width: 100%;
+  margin-bottom: 0.65em;
+  border: 4px solid #e8f3f4;
+  border-radius: 2em;
+  background: #e8f3f4;
+  font-size: 0.85em;
+  touch-action: pan-y pinch-zoom;
+  user-select: none;
+
+  &::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 66.667%;
+    border-radius: inherit;
+    background: #286780;
+    transition: left 180ms ease, width 180ms ease;
+  }
+
+  &:has(input[value="all"]:checked)::before {
+    left: 66.667%;
+    width: 33.333%;
+  }
 
   label {
+    position: relative;
     margin: 0;
-    padding: 0.5em 0 0.5em 0.4em;
-    font-size: 0.9em;
-  }
-
-  input[type="checkbox"] {
-    width: 1em;
-    height: 1em;
-    accent-color: #286780;
-  }
-
-  .publication-summary {
-    order: -1;
-    padding-right: 0.5em;
-    font-size: 0.9em;
+    padding: 0.6em 0;
+    text-align: center;
     font-weight: 600;
+    color: #24545d;
+    transition: color 180ms ease;
   }
 
-  .publication-key,
-  .publication-list {
-    grid-column: 1 / -1;
+  input[type="radio"] {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    opacity: 0;
   }
 
-  .publication-key {
-    margin: 0.25em 0 0.6em;
-    font-size: $type-size-6;
+  label:has(:checked) {
+    color: #fff;
   }
 
-  input:not(:checked) ~ .publication-list .publication-list__additional,
-  input:not(:checked) ~ .publication-summary .publication-summary__all,
-  input:checked ~ .publication-summary .publication-summary__first {
-    display: none;
+  &:has(:focus-visible) {
+    outline: 2px solid var(--global-text-color);
+    outline-offset: 3px;
   }
+
+  html[data-theme="dark"] & {
+    background: #304b50;
+    border-color: #304b50;
+
+    &::before { background: #95d5ee; }
+    label { color: #e4f3f4; }
+    label:has(:checked) { color: #153642; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    &::before, label { transition: none; }
+  }
+}
+
+.publication-key {
+  margin: 0.25em 0 0.6em;
+  font-size: $type-size-6;
+}
+
+.publication-filter:has(input[value="lead"]:checked) ~ .publication-list .publication-list__additional {
+  display: none;
 }
 
 .publication-list {
