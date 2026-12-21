@@ -3,6 +3,9 @@ permalink: /
 title: "Research"
 title_id: research
 author_profile: true
+friend:
+  name: ""
+  url: ""
 redirect_from:
   - /about/
   - /about.html

@@ -60,6 +60,79 @@
   }
 }
 
+.sidebar__friends {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3em 1em;
+  margin-top: 1em;
+  padding-top: 0.65em;
+  border-top: 1px solid var(--global-border-color);
+
+  h3 {
+    margin: 0;
+    font-size: 0.85em;
+  }
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5em;
+    padding: 0.35em 0;
+    color: #286780;
+    font-size: $type-size-6;
+    text-decoration: none;
+
+    &:hover span, &:focus span {
+      text-decoration: underline;
+    }
+
+    html[data-theme="dark"] & {
+      color: #95d5ee;
+    }
+  }
+
+  span {
+    overflow-wrap: anywhere;
+  }
+
+  .fa-arrow-up-right-from-square {
+    font-size: 0.75em;
+  }
+
+  @include breakpoint($large) {
+    display: block;
+  }
+}
+
+// Keep the last sidebar link accessible above the fixed footer on short screens.
+@media screen and (min-width: $sidebar-screen-min-width) {
+  .sidebar--with-friend {
+    top: 2em;
+    height: calc(100vh - 9em);
+  }
+}
+
+@media screen and (min-width: $sidebar-screen-min-width) and (max-height: 820px) {
+  .sidebar--with-friend {
+    top: 0;
+    height: calc(100vh - 7em);
+
+    .author__avatar img {
+      max-width: 115px;
+    }
+
+    .author__bio {
+      margin-bottom: 0.65em;
+    }
+
+    .sidebar__friends {
+      margin-top: 0.5em;
+      padding-top: 0.4em;
+    }
+  }
+}
+
 .sidebar__right {
   margin-bottom: 1em;
 
